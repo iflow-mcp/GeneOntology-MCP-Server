@@ -1,5 +1,5 @@
 {
-  "name": "go-server",
+  "name": "@iflow-mcp/go-server",
   "version": "1.0.0",
   "description": "A comprehensive Model Context Protocol server for accessing Gene Ontology data with tools for term search, ontology navigation, gene annotations, and enrichment analysis",
   "main": "build/index.js",
